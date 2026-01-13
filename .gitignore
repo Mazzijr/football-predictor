@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+history_predictions.csv
+team_factors.json
+settings.json
+__pycache__/
+*.pyc
+.venv/
+venv/
